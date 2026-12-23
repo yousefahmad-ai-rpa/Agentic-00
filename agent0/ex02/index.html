@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- تحديد ترميز الصفحة لدعم الأحرف العربية وغيرها. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom</title>
+    <!-- ربط الصفحة بملف التنسيقات. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- رأس الصفحة الذي يحتوي على اسم الصحيفة وشعارها. -->
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <!-- القسم الرئيسي لعرض المقال. -->
+    <main class="container">
+        <article class="article-card">
+
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date"></span>
+            </div>
+
+            <!-- مكان عرض محتوى المقال الناتج من برنامج Python. -->
+            <div class="article-body">
+                <p class="publication-label">Offline preview — manually drafted example</p>
+<p>Two Windows Errors Interrupt a 42 Amman Python Setup</p>
+<p>A 42 Amman learner needed one Windows command to create five annotated Python scripts. PowerShell did not recognize the py launcher and rejected the CMD caret continuation marker. The follow-up provided a PowerShell-only way to create the files, and the learner later requested documentation and run commands.</p>
+            </div>
+
+        </article>
+    </main>
+
+    <!-- تذييل الصفحة ومعلومات التمرين. -->
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <!-- عرض تاريخ اليوم تلقائيًا باستخدام JavaScript. -->
+    <script>
+        const dateEl = document.getElementById("article-date");
+        if (dateEl) {
+            const now = new Date();
+            dateEl.textContent = now.toLocaleDateString("en-GB", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric"
+            });
+        }
+    </script>
+
+</body>
+</html>

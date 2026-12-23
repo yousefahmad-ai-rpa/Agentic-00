@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- تحديد ترميز الصفحة لدعم الأحرف العربية وغيرها. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <!-- ربط الصفحة بملف التنسيقات. -->
+    <link rel="stylesheet" href="style.css">
+    <!-- تنسيقات عرض المقالين على الشاشات المختلفة. -->
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- رأس الصفحة الذي يحتوي على اسم الصحيفة وشعارها. -->
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <!-- عرض نسختي الخبر جنبًا إلى جنب على الشاشات الكبيرة. -->
+    <div class="editions-grid">
+
+        <!-- النسخة الجادة من الخبر. -->
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                <p class="publication-label">Offline preview — manually drafted example</p>
+<p>Two Windows Errors Interrupt a 42 Amman Python Setup</p>
+<p>A 42 Amman learner needed one Windows command to create five annotated Python scripts. PowerShell did not recognize the py launcher and rejected the CMD caret continuation marker. The follow-up provided a PowerShell-only way to create the files, and the learner later requested documentation and run commands.</p>
+<p>The learner was organizing a Python assignment into separate exercise folders and asked for one command to create the five annotated files.</p>
+<p>The recorded output showed two problems. PowerShell did not recognize the py launcher, and it reported an unexpected caret while parsing the CMD line continuation.</p>
+<p>The follow-up moved the proposed file creation into native PowerShell. The learner then asked for a GitHub README and commands to run the exercises.</p>
+<p>The learner put the request plainly, in a remark translated from Arabic.</p>
+<p>I don’t want to download build.py. I just want a CMD command.</p>
+            </div>
+        </article>
+
+        <!-- النسخة الساخرة من الخبر. -->
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                <p class="publication-label">Offline preview — manually drafted example</p>
+<p>Caret Reports for Duty in the Wrong Windows Shell</p>
+<p>A 42 Amman Python exercise requested one Windows command for five annotated scripts. PowerShell registered two objections: it could not find the py launcher, and the CMD caret had arrived in the wrong shell. The follow-up supplied a PowerShell-only block, while the learner moved on to documentation and run commands.</p>
+<p>The assignment called for five files. The setup first held a brief meeting about punctuation.</p>
+<p>The missing py launcher supplied the first error. The caret supplied the second, with PowerShell calling it an unexpected token.</p>
+<p>A PowerShell-only block then took over the proposed file creation. The next requests were for a README and ways to run the work.</p>
+<p>The learner put the request plainly, in a remark translated from Arabic.</p>
+<p>I don’t want to download build.py. I just want a CMD command.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- تذييل الصفحة ومعلومات التمرين. -->
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <!-- عرض تاريخ اليوم تلقائيًا باستخدام JavaScript. -->
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>

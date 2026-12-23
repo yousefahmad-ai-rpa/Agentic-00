@@ -1,0 +1,9 @@
+cd ..\ex03
+python .\article.py
+
+
+cd .\ex02
+python .\article.py
+
+
+Invoke-Item .\index.html
